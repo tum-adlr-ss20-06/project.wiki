@@ -68,7 +68,9 @@ I think there are 2 cases in which we are going to use merging during this proje
 
 ### Merge conflicts:
 
-If there are no merge conflicts during merge, an automatic merging is carried out and a new commit is created for the merged state. For this we usually have to type in a commit message or we can easily accept the default one. (Something like "Merged my_branch into master.") Sometimes however there are merge conflicts, if both of us have modified the same file at the same point. Then git says, that there are merge conflicts, which have to be resolved and after that we should commit the changes by hand. (Instead of the automatic commit in the previous case) It also says, which files have merge conflicts. 
+If there are no merge conflicts during merge, an automatic merging is carried out and a new commit is created for the merged state. In this we don't have to do anything, everything goes automatically. The new commit will be the last commit of the branch we merged into our branch.
+
+Sometimes however there are merge conflicts, if both of us have modified the same file at the same point. In this case first a commit manager pops up and we should type in a commit message, or just except the default one. Then git says, that there are merge conflicts which have to be resolved and after that we should commit the changes again by hand. It also says, which files have merge conflicts. 
 
 To resolve a merge conflict we should open a file and find the conflicting parts. These are denoted by git in the following way. (Suppose we would like to merge other_branch into our branch) 
 
